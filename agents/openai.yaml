@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ten Investor Lenses"
+  short_description: "Compare valuation, growth, risk and index alternatives"
+  default_prompt: "Use $investor-lenses to evaluate a listed company against a broad index and challenge the thesis."
